@@ -6,11 +6,11 @@ El Framework de Frappe, se compone, en su ambiente productivo, de las siguientes
 
 
 
-### Requerimientos Software
+## Requerimientos Software
 
 ##### 
 
 
-### Requerimientos hardware
+## Requerimientos hardware
 
 ##### 
