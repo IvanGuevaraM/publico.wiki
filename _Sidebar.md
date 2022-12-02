@@ -1,4 +1,4 @@
-# Instalación AVC  
+ # Instalación AVC  
   ## Requisitos  
    ### Hardware  
    ### Configuración SO  
