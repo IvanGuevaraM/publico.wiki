@@ -1,6 +1,6 @@
 # Instalación AVC
 
-## Prerequisitos
+__Prerequisitos
 ### Hardware
 ### Configuración SO
 ### Stack
