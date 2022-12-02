@@ -1,1 +1,3 @@
-Welcome to the publico wiki!
+Bienvenido al Wiki técnico de Interconectando® AVC
+
+[Instalación](/Instalacion)
